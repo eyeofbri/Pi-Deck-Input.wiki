@@ -1,0 +1,18 @@
+**Pi-Deck-Input**
+
+- [Home](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Home)
+- [Getting Started](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Getting-Started)
+- [Supported Hardware](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Supported-Hardware)
+- [Using Control Center](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Using-Control-Center)
+- [Pointer and Scroll Tuning](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Pointer-and-Scroll-Tuning)
+- [Button Assignments](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Button-Assignments)
+- [Profiles and RGB](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Profiles-and-RGB)
+- [Calibration](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Calibration)
+- [Diagnostics](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Diagnostics)
+- [Desktop Integration](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Desktop-Integration)
+- [Updates and Rollback](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Updates-and-Rollback)
+- [Configuration Backups](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Configuration-Backups)
+- [Troubleshooting](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Troubleshooting)
+- [Reporting Issues](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Reporting-Issues)
+- [Advanced Configuration](https://github.com/eyeofbri/Pi-Deck-Input/wiki/Advanced-Configuration)
+- [FAQ](https://github.com/eyeofbri/Pi-Deck-Input/wiki/FAQ)
